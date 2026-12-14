@@ -1,0 +1,182 @@
+{
+ "factor_estimators": [
+  {
+   "thr": 0.02,
+   "estimator": "arith",
+   "male": 0.026477126086678113
+  },
+  {
+   "thr": 0.02,
+   "estimator": "geom",
+   "male": 0.026570695718950342
+  },
+  {
+   "thr": 0.02,
+   "estimator": "median",
+   "male": 0.02622167137048392
+  },
+  {
+   "thr": 0.02,
+   "estimator": "geom_labw",
+   "male": 0.026323168804524996
+  },
+  {
+   "thr": 0.03,
+   "estimator": "arith",
+   "male": 0.03557715734992676
+  },
+  {
+   "thr": 0.03,
+   "estimator": "geom",
+   "male": 0.03586209798355094
+  },
+  {
+   "thr": 0.03,
+   "estimator": "median",
+   "male": 0.034080577192251243
+  },
+  {
+   "thr": 0.03,
+   "estimator": "geom_labw",
+   "male": 0.035353052166220304
+  }
+ ],
+ "reference_0p5": [
+  {
+   "thr": 0.02,
+   "n": 188,
+   "labs": 26,
+   "male_vs_0p5_unchanged": 0.03047329076175944,
+   "male_vs_1p_same": 0.02550337698076353,
+   "rule_dev": 0.016203040257502025
+  },
+  {
+   "thr": 0.03,
+   "n": 188,
+   "labs": 26,
+   "male_vs_0p5_unchanged": 0.037466537394739756,
+   "male_vs_1p_same": 0.0348469009672695,
+   "rule_dev": 0.016203040257502025
+  }
+ ],
+ "failing_by_reason": [
+  {
+   "thr": 0.02,
+   "reason": "BMP outside range",
+   "n": 144,
+   "labs": 23,
+   "male": 0.03808227507130945
+  },
+  {
+   "thr": 0.02,
+   "reason": "BMP outside range + RSD > 6%",
+   "n": 26,
+   "labs": 5,
+   "male": 0.03602028758076422
+  },
+  {
+   "thr": 0.02,
+   "reason": "RSD > 6%",
+   "n": 19,
+   "labs": 5,
+   "male": 0.042820531880330394
+  },
+  {
+   "thr": 0.02,
+   "reason": "incomplete + BMP outside range",
+   "n": 1,
+   "labs": 1,
+   "male": 0.03516296942663004
+  },
+  {
+   "thr": 0.02,
+   "reason": "incomplete + BMP outside range + RSD > 6%",
+   "n": 7,
+   "labs": 4,
+   "male": 0.06009516679813783
+  },
+  {
+   "thr": 0.02,
+   "reason": "no cellulose control",
+   "n": 5,
+   "labs": 2,
+   "male": 0.055701464599862784
+  },
+  {
+   "thr": 0.03,
+   "reason": "BMP outside range",
+   "n": 144,
+   "labs": 23,
+   "male": 0.05995379834056465
+  },
+  {
+   "thr": 0.03,
+   "reason": "BMP outside range + RSD > 6%",
+   "n": 26,
+   "labs": 5,
+   "male": 0.046711651677105774
+  },
+  {
+   "thr": 0.03,
+   "reason": "RSD > 6%",
+   "n": 19,
+   "labs": 5,
+   "male": 0.0476014147434057
+  },
+  {
+   "thr": 0.03,
+   "reason": "incomplete + BMP outside range",
+   "n": 1,
+   "labs": 1,
+   "male": 0.09712773802647821
+  },
+  {
+   "thr": 0.03,
+   "reason": "incomplete + BMP outside range + RSD > 6%",
+   "n": 7,
+   "labs": 4,
+   "male": 0.06574847743906186
+  },
+  {
+   "thr": 0.03,
+   "reason": "no cellulose control",
+   "n": 5,
+   "labs": 2,
+   "male": 0.039401973818481116
+  }
+ ],
+ "failing_no_trigger": {
+  "0.02": 3,
+  "0.03": 3
+ },
+ "il_primary_leave_one_lab": [
+  {
+   "thr": 0.02,
+   "full": 0.030909230225796978,
+   "lo": 0.028529424929907156,
+   "hi": 0.03357866276557957
+  },
+  {
+   "thr": 0.03,
+   "full": 0.02705866052073853,
+   "lo": 0.02355793497994153,
+   "hi": 0.0302461645148192
+  }
+ ],
+ "renewed_acceleration": [
+  {
+   "thr": 0.02,
+   "n": 206,
+   "renewed": 0,
+   "male_renewed": NaN,
+   "male_other": 0.02657069571895035
+  },
+  {
+   "thr": 0.03,
+   "n": 206,
+   "renewed": 0,
+   "male_renewed": NaN,
+   "male_other": 0.03586209798355094
+  }
+ ]
+}

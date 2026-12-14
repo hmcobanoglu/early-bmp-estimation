@@ -61,6 +61,32 @@ Scripts 08, 11 and 14 write figures and tables to `04_manuscript_v2/`, which is 
 Scripts 04 and 16 also read subset D of the supplementary data of Hafner et al. (2020, Water 12, 1752),
 expected at `05_literature/supplements/Hafner2020_SI/extracted/data/D.csv`.
 
+## Analyses added during peer review (`revision/`)
+
+```
+revision/code/      scripts r00-r16, run in numeric order after scripts 01-07
+revision/outputs/   condition-level results and summaries used in the article
+```
+
+| Script | Purpose |
+|---|---|
+| r00 (R) | Criterion day and BMP at the 0.5% net 3 d threshold |
+| r01 | Relative production rate r3, rate-triggered estimates, first-order relation |
+| r02 | Transfer of completion factors to 2023-2024; amount of calibration data |
+| r03 | Threshold-time rule of Da Silva et al. (2018) |
+| r04 | Bound multiplier and ordinary least squares in place of ridge regression |
+| r05 | 0.5% versus 1% net 3 d criterion |
+| r06 | Window length, alternative reference, measurement interval |
+| r07 | Matched timing, error regression on ln r3, earlier tests of the same laboratory, lag phase |
+| r09, r12 | Completion-factor estimators, failing tests, transfer and reference checks |
+| r15 | First test day with 90% of conditions within the tolerance (common bootstrap draws) |
+| r16 | Cellulose ratio, signed error and whey in the 2023-2024 study; sample of the ln r3 regression |
+| r08, r10, r11 | Figures and tables (written to `revision/manuscript/`) |
+
+The rate-based analyses were developed after both datasets had been examined; all thresholds
+examined are reported. r11 and r15 update the LaTeX tables of the manuscript source, which is not
+part of this repository. For r00 set `root` to the repository root.
+
 ## Licence
 
 Code: MIT (see `LICENSE`). Data: licences of the original repositories (see `01_data_v2/raw/`).

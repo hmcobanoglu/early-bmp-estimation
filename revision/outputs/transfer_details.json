@@ -1,0 +1,192 @@
+{
+ "cel_mean_day10_2016_2018": 337.0,
+ "cel_mean_day10_folds_range": [
+  335.0,
+  340.9
+ ],
+ "il_screen_tests": {
+  "tests": 58,
+  "low": 22,
+  "low_failing": 18,
+  "failing": 32,
+  "passed": 26,
+  "passed_not_low": 22,
+  "ppv": 0.818,
+  "sensitivity": 0.562,
+  "specificity": 0.846
+ },
+ "il_screen_errors_day10": {
+  "locked": {
+   "low": {
+    "n": 35,
+    "labs": 11,
+    "male": 0.28,
+    "signed": -0.237,
+    "share_failing": 0.86
+   },
+   "not_low": {
+    "n": 57,
+    "labs": 16,
+    "male": 0.113,
+    "signed": -0.055,
+    "share_failing": 0.47
+   }
+  },
+  "P1": {
+   "low": {
+    "n": 35,
+    "labs": 11,
+    "male": 0.305,
+    "signed": -0.293,
+    "share_failing": 0.86
+   },
+   "not_low": {
+    "n": 57,
+    "labs": 16,
+    "male": 0.124,
+    "signed": -0.065,
+    "share_failing": 0.47
+   }
+  }
+ },
+ "il_primary_signed_day10": {
+  "locked": {
+   "signed": -0.071,
+   "loo": [
+    -0.091,
+    -0.042
+   ],
+   "negative": 14,
+   "n": 16
+  },
+  "P1": {
+   "signed": -0.075,
+   "loo": [
+    -0.093,
+    -0.05
+   ],
+   "negative": 14,
+   "n": 16
+  },
+  "C1": {
+   "signed": -0.06,
+   "loo": [
+    -0.088,
+    -0.029
+   ],
+   "negative": 13,
+   "n": 16
+  }
+ },
+ "il_primary_fraction_day10": {
+  "Rabbit feed": 0.896,
+  "Sunflower seeds": 0.84,
+  "Wheat straw": 0.577
+ },
+ "il_primary_tstar": {
+  "Rabbit feed": 19.0,
+  "Sunflower seeds": 22.5,
+  "Wheat straw": 30.0
+ },
+ "iis_fraction_day10": {
+  "feed": 0.954,
+  "readily": 0.962,
+  "straw": 0.638
+ },
+ "il_primary_rate_signed": {
+  "0.01": 0.009,
+  "0.02": -0.0,
+  "0.03": -0.016,
+  "0.04": -0.024,
+  "0.05": -0.021
+ },
+ "whey_day10": {
+  "synchronous_nonreference": {
+   "locked": {
+    "n": 6,
+    "labs": 6,
+    "male": 0.09,
+    "signed": 0.01
+   },
+   "P1": {
+    "n": 6,
+    "labs": 6,
+    "male": 0.115,
+    "signed": -0.08
+   }
+  },
+  "all_accepted": {
+   "locked": {
+    "n": 12,
+    "labs": 12,
+    "male": 0.086,
+    "signed": 0.014
+   },
+   "P1": {
+    "n": 12,
+    "labs": 12,
+    "male": 0.096,
+    "signed": -0.042
+   }
+  }
+ },
+ "whey_rate_trigger": {
+  "0.01": {
+   "n": 12,
+   "of": 12,
+   "labs": 12,
+   "male": 0.035,
+   "signed": -0.016,
+   "within10": 11,
+   "lead_med": 1.5
+  },
+  "0.02": {
+   "n": 12,
+   "of": 12,
+   "labs": 12,
+   "male": 0.037,
+   "signed": -0.017,
+   "within10": 11,
+   "lead_med": 5.055
+  },
+  "0.03": {
+   "n": 12,
+   "of": 12,
+   "labs": 12,
+   "male": 0.062,
+   "signed": -0.045,
+   "within10": 8,
+   "lead_med": 7.555
+  },
+  "0.04": {
+   "n": 12,
+   "of": 12,
+   "labs": 12,
+   "male": 0.099,
+   "signed": -0.079,
+   "within10": 7,
+   "lead_med": 8.055
+  },
+  "0.05": {
+   "n": 12,
+   "of": 12,
+   "labs": 12,
+   "male": 0.099,
+   "signed": -0.078,
+   "within10": 7,
+   "lead_med": 8.5
+  }
+ },
+ "lnr3_regression": {
+  "condition_days": 980,
+  "labs": 26,
+  "r3_nonpositive": 19,
+  "r3_undefined": 16
+ },
+ "reference_labs_round1": {
+  "conditions": 20,
+  "tests": 5,
+  "tests_synchronous": 2,
+  "noncellulose_synchronous": 6
+ }
+}

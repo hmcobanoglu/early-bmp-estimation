@@ -11,3 +11,16 @@
 9. 2026-11-15 (third round of pre-submission reviews): (a) fully nested sensitivity for day 10 (`17_nested_sensitivity.py`): completion curves, kinetic bound, cellulose mean, gamma, imputation and standardisation re-estimated inside each inner fold of the penalty selection; MALE 0.082 vs 0.083 as run, penalty identical in 7 of 27 folds. (b) The verification column added by `15_cellulose_adjusted_noncel.py` had been appended to `03_outputs_v2/iis/iis_lolo_predictions.csv` and `il_predictions.csv`; both files were restored (the IIS file again matches its LOCK checksum) and the check now writes separate files. (c) `09_build_bibliography.py` was changed after the lock to unescape HTML entities and protect acronyms in titles; it does not affect any analysis. (d) An anonymised review package is built by `18_build_review_package.py`.
 10. 2026-11-15 (final pre-submission review): descriptive additions only. `19_supplement_extras.py`: completion fractions of the fixed methods for a worked example; sensitivity of the day-10 error to the reference definition (bottle mean at the last measurement); counts quoted in the text. Table 1 gained a between-condition RSD column. Journal titles in the reference list were abbreviated (`20_bib_abbreviations.py`). The public code repository is assembled by `21_build_github_package.py`.
 11. 2026-11-15 (last pre-submission reviews): text and presentation changes only. Diagnostic summary of the exploratory day-10 cellulose ratio (positive predictive value 39/42, sensitivity 39/65, specificity 53/56) and the error of conditions with a ratio of at least 0.9 (193 conditions, MALE 0.070) were added from existing outputs. Checked and unchanged: software versions (R 4.6.2, biogas 1.64.0, Python 3.14.5, scikit-learn 1.8.0); the two Table 2 differences of 0.074 are distinct values (0.07415 and 0.07414); only one test (2023-2024, failing the screen) contained cellulose at two ISRs. Four verified references were added.
+
+12. Analyses added during peer review (`revision/`, scripts r00-r16). None of the fixed-day methods or their
+    calibrated models was changed. Added after both datasets had been examined: the recent relative
+    production rate r3 and the error regression on ln r3; rate-triggered estimates with class completion
+    factors (thresholds 0.01-0.05 d-1, all reported) and their transfer to 2023-2024 with factors from all
+    accepted 2016-2018 conditions; the first-order relation between completion and relative rate; the
+    threshold-time rule of Da Silva et al. (2018) as a comparator; analyses of the calibration data needed
+    (random subsets of laboratories, the laboratory's own tests, leave-one-feed-out); the bound multiplier
+    (1.05-3) and ordinary least squares in place of ridge regression; the 0.5% net 3 d threshold; window
+    length, alternative reference, lag duration and measurement interval of the rate-triggered estimate;
+    the first test day reaching 90% within the tolerance recomputed with common bootstrap draws for all
+    tolerances; the day-10 cellulose ratio applied to the 2023-2024 tests, the signed day-10 error of the
+    primary set and the results for whey.
